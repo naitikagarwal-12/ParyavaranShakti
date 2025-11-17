@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+.fontCurs {
+  font-family: "Dancing Script", cursive;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.card {
+  flex: 0 0 auto;
+  width: 400px;
+}
+
+.cardBox {
+  animation: scroll 10s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-25%);
+  }
+}
+
+.card-container:hover .cardBox {
+  animation-play-state: paused;
+}
+
